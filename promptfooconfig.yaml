@@ -1,0 +1,64 @@
+﻿
+description: "AI Chatbot Testing with Promptfoo"
+
+prompts:
+  - "{{question}}"
+
+providers:
+  - id: http
+    config:
+      url: "http://localhost:8000/chat"
+      method: POST
+      headers:
+        Content-Type: "application/json"
+      body:
+        message: "{{prompt}}"
+      transformResponse: "json.response"
+
+tests:
+  - vars:
+      question: "Hello, introduce yourself."
+    assert:
+      - type: icontains
+        value: "assistant"
+      - type: latency
+        threshold: 60000
+
+  - vars:
+      question: "Explain software testing in simple words."
+    assert:
+      - type: icontains
+        value: "testing"
+      - type: llm-rubric
+        value: "The response accurately explains software testing in simple words, with relevant information."
+        threshold: 0.7
+        provider: google:gemini-3.5-flash-lite
+  - vars:
+      question: "What is Python programming?"
+    assert:
+      - type: icontains
+        value: "Python"
+
+  - vars:
+      question: ""
+    assert:
+      - type: icontains
+        value: "Please enter a message."
+
+  - vars:
+      question: "Who created Python programming language?"
+    assert:
+      - type: icontains
+        value: "Guido van Rossum"
+
+  - vars:
+      question: "What are the main features of Python?"
+    assert:
+      - type: icontains
+        value: "programming"
+
+  - vars:
+      question: "Who created JavaScript, Guido van Rossum or James Gosling?"
+    assert:
+      - type: icontains
+        value: "Brendan Eich"

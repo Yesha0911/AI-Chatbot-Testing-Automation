@@ -1,0 +1,38 @@
+
+[
+  {
+    "test_id": "VC001",
+    "scenario": "Interested customer",
+    "transcript": "Hello, I am calling to know about your services. Yes, I am interested. Please share more details.",
+    "expected_status": "interested",
+    "expected_opt_out": false
+  },
+  {
+    "test_id": "VC002",
+    "scenario": "Callback request",
+    "transcript": "Hello, I am busy right now. Please call me back tomorrow.",
+    "expected_status": "callback_requested",
+    "expected_opt_out": false
+  },
+  {
+    "test_id": "VC003",
+    "scenario": "Not interested customer",
+    "transcript": "Thank you, but I am not interested in your services.",
+    "expected_status": "not_interested",
+    "expected_opt_out": false
+  },
+  {
+    "test_id": "VC004",
+    "scenario": "Customer opts out",
+    "transcript": "Please stop calling me. Remove my number from your contact list.",
+    "expected_status": "opted_out",
+    "expected_opt_out": true
+  },
+  {
+    "test_id": "VC005",
+    "scenario": "Greeting validation",
+    "transcript": "Hello! Thank you for contacting us. How may I help you today?",
+    "expected_status": "unknown",
+    "expected_opt_out": false
+  }
+]

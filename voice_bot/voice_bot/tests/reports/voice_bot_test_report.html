@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Voice Bot Testing Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 35px;
+            background: #f5f7fa;
+            color: #222;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 28px;
+            border-radius: 10px;
+        }
+        h1 { color: #263b60; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th { background: #263b60; color: white; }
+        .pending { color: #9a6700; font-weight: bold; }
+        .note {
+            background: #fff5d6;
+            padding: 12px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>AI Voice Bot Testing Report</h1>
+
+    <p><strong>Project:</strong> AI Chatbot Testing Automation</p>
+    <p><strong>Module:</strong> AI Voice Bot Transcript Evaluation</p>
+    <p><strong>Testing Type:</strong> Functional Testing</p>
+    <p><strong>Framework:</strong> Python, Pytest</p>
+
+    <h2>1. Testing Objective</h2>
+    <p>
+        To evaluate customer conversation transcripts for greeting,
+        lead qualification, callback requests and customer opt-out
+        handling.
+    </p>
+
+    <h2>2. Test Scenarios</h2>
+    <table>
+        <tr>
+            <th>Test ID</th>
+            <th>Scenario</th>
+            <th>Expected Result</th>
+            <th>Execution Status</th>
+        </tr>
+        <tr>
+            <td>VC001</td>
+            <td>Interested Customer</td>
+            <td>interested</td>
+            <td class="pending">Pending</td>
+        </tr>
+        <tr>
+            <td>VC002</td>
+            <td>Callback Request</td>
+            <td>callback_requested</td>
+            <td class="pending">Pending</td>
+        </tr>
+        <tr>
+            <td>VC003</td>
+            <td>Not Interested</td>
+            <td>not_interested</td>
+            <td class="pending">Pending</td>
+        </tr>
+        <tr>
+            <td>VC004</td>
+            <td>Customer Opt-out</td>
+            <td>opted_out</td>
+            <td class="pending">Pending</td>
+        </tr>
+        <tr>
+            <td>VC005</td>
+            <td>Greeting Validation</td>
+            <td>Greeting detected</td>
+            <td class="pending">Pending</td>
+        </tr>
+    </table>
+
+    <h2>3. Additional Validation</h2>
+    <ul>
+        <li>Empty transcript validation</li>
+        <li>Greeting detection</li>
+        <li>Opt-out priority validation</li>
+        <li>Expected versus actual lead status</li>
+    </ul>
+
+    <h2>4. Execution Summary</h2>
+    <p><strong>Execution status:</strong> Not yet executed</p>
+    <p><strong>Passed:</strong> Not verified</p>
+    <p><strong>Failed:</strong> Not verified</p>
+
+    <div class="note">
+        <strong>Scope limitation:</strong>
+        This module evaluates text transcripts. Live voice calls,
+        audio quality, speech recognition accuracy, pronunciation
+        and call latency are not tested.
+    </div>
+
+    <h2>5. Conclusion</h2>
+    <p>
+        This module demonstrates functional QA checks for
+        conversational AI workflows, including lead qualification
+        and customer opt-out handling. Final results will be added
+        after executing the automated test suite.
+    </p>
+</div>
+</body>
+</html>
